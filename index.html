@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Unrescued</title>
-  <meta name="description" content="Unrescued is a co-op zombie roguelite for 1–4 players. Take a different job each day in a dead city, make it home, and keep a forgotten building alive long enough to call the last helicopter.">
+  <title>Unrescued — No one came for us.</title>
+  <meta name="description" content="Unrescued is a co-op tactical zombie roguelite for 1–4 players. Search six hand-built districts for what the people at home need, extract alive, and grow a forgotten building into a safe haven until you can call the last helicopter.">
   <meta name="theme-color" content="#0c0f13">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Unrescued — No one came for us.">
-  <meta property="og:description" content="A co-op zombie roguelite for 1–4 players. In development for PC.">
+  <meta property="og:description" content="A co-op tactical zombie roguelite for 1–4 players. In development for PC (Steam). Made with Unity 6.">
   <meta property="og:url" content="https://dmlwls95.github.io/unrescued-site/">
   <meta property="og:image" content="https://dmlwls95.github.io/unrescued-site/img/hero.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -23,26 +23,35 @@
   <div class="wrap hero__body">
     <img class="hero__logo" src="img/logo.png" width="1280" height="436" alt="Unrescued">
     <h1 class="hero__tagline">No one came for us.</h1>
-    <p class="hero__lead">A co-op zombie roguelite for 1–4 players. Take a different job each day in a dead city, make it home, and keep a forgotten building alive long enough to call the last helicopter.</p>
+    <p class="hero__lead">A co-op tactical zombie roguelite for 1–4 players. Search a dead city for what the people at home need, extract alive, and turn a forgotten building into a safe haven until you can call the last helicopter.</p>
     <div class="hero__actions">
-      <a class="btn" href="#video">Watch the video</a>
+      <a class="btn" href="#video">Gameplay trailer</a>
       <span class="btn btn--quiet" id="steam-button" aria-disabled="true">Steam page coming soon</span>
     </div>
-    <p class="hero__status">In development · PC · Made with Unity</p>
+    <p class="hero__status">Playable build &middot; PC (Steam) &middot; 1–4 Players (Solo &amp; Online Co-op) &middot; Made with Unity 6</p>
   </div>
 </header>
+
+<section class="strip" aria-label="Key highlights">
+  <div class="wrap strip__grid">
+    <div class="strip__item"><b>1–4</b><span>Online Co-op &amp; Solo</span></div>
+    <div class="strip__item"><b>6</b><span>Hand-Built Districts</span></div>
+    <div class="strip__item"><b>6</b><span>Story Operations &amp; Bosses</span></div>
+    <div class="strip__item"><b>11</b><span>Fighting Styles &amp; Skills</span></div>
+  </div>
+</section>
 
 <main>
 
   <section class="story wrap" aria-labelledby="story-title">
     <div class="story__text">
-      <p class="eyebrow">The story</p>
+      <p class="eyebrow">The premise</p>
       <h2 id="story-title">On paper, everyone here was rescued.</h2>
-      <p>When the city of Calder was evacuated, the army stencilled <b>RESCUED</b> on the shutter of Linden Plaza and moved on. On paper, everyone inside was saved, so nobody came back.</p>
-      <p>Someone left inside sprayed <b class="red">UN</b> over it in red. You are the people behind that shutter.</p>
+      <p>When the city of Calder was evacuated, the army stencilled <b>RESCUED</b> on the shutter of Linden Plaza and moved on. On paper, everyone inside was cleared, so nobody ever came back.</p>
+      <p>Someone trapped inside sprayed <b class="red">UN</b> over it in red. You are the people behind that shutter &mdash; heading back into a dead city until you can call the last helicopter yourselves.</p>
     </div>
     <figure class="shot story__shot">
-      <img src="img/story.jpg" width="1920" height="1080" loading="lazy" alt="Four survivors stand in the rain in front of the plaza shutter: the army stencil RESCUED with UN sprayed over it in red, and EVAC COMPLETE.">
+      <img src="img/story.jpg" width="1440" height="810" loading="lazy" alt="A survivor stands in the rain beneath the shutter of Linden Plaza, stencilled RESCUED with red spray-painted UN.">
     </figure>
   </section>
 
@@ -50,47 +59,47 @@
     <p class="eyebrow">Gameplay</p>
     <h2 id="video-title">See it in motion</h2>
     <div class="video" id="video-box">
-      <img class="video__poster" src="img/poster.jpg" width="1920" height="1080" loading="lazy" alt="Four survivors hold a flare ring at a gas station while the horde closes in.">
+      <img class="video__poster" src="img/poster.jpg" width="1600" height="900" loading="lazy" alt="Four survivors hold the rain-slicked rooftop helipad under a sweeping helicopter searchlight.">
       <button class="video__play" id="video-play" type="button" hidden>
         <span class="video__icon" aria-hidden="true"></span>
-        <span>Play video</span>
+        <span>Play trailer</span>
       </button>
-      <p class="video__soon" id="video-soon">Video coming soon</p>
+      <p class="video__soon" id="video-soon">New gameplay trailer coming soon</p>
     </div>
   </section>
 
   <section class="compare wrap" aria-labelledby="compare-title">
     <p class="eyebrow">What makes it different</p>
     <h2 id="compare-title">Not a sandbox. A run.</h2>
-    <p class="compare__intro">From above it looks like zombie survival: an isometric dead city and a flashlight in the rain. The difference is the shape of a run. Every run has a start, a rhythm and an end.</p>
+    <p class="compare__intro">At first glance it looks like isometric zombie survival: rain, flashlights, and dead streets. What sets Unrescued apart is why you go out &mdash; every sortie serves someone at home, and every run builds toward an ending.</p>
     <div class="compare__table" role="table" aria-label="A survival sandbox compared with Unrescued">
       <div class="compare__row compare__head" role="row">
-        <span role="columnheader">A survival sandbox</span>
+        <span role="columnheader">Traditional survival sandbox</span>
         <span role="columnheader">Unrescued</span>
       </div>
       <div class="compare__row" role="row">
-        <span role="cell">How long can you last? There is no ending.</span>
-        <span role="cell">Every run ends. Build up the base, then call the last helicopter from the roof.</span>
+        <span role="cell">Survive indefinitely with no real ending.</span>
+        <span role="cell">Every run builds to a climax: grow the shelter, bring home the people left behind, and call the last helicopter from the roof.</span>
       </div>
       <div class="compare__row" role="row">
-        <span role="cell">Your character is a stat screen.</span>
-        <span role="cell">You draw character cards: who you were, and how you fight. Each run builds differently.</span>
+        <span role="cell">Hunger meters, upkeep, and daily chores wear you down.</span>
+        <span role="cell">Tactical mistakes kill you, not maintenance timers. The base is a safe haven that grows with you and never punishes you for leaving.</span>
       </div>
       <div class="compare__row" role="row">
-        <span role="cell">You wander a huge map.</span>
-        <span role="cell">Each day you pick one job: a rescue, a break-in, a night run. The streets are rebuilt every raid.</span>
+        <span role="cell">Wander one sprawling map with no clear destination.</span>
+        <span role="cell">Six hand-built districts to search at your own pace, driven by specific requests from the people living at home.</span>
       </div>
       <div class="compare__row" role="row">
-        <span role="cell">Lose the zombies and you are safe.</span>
-        <span role="cell">What you wake follows you.</span>
+        <span role="cell">Your survivor is a blank stat sheet.</span>
+        <span role="cell">Character cards define who you were and how you fight &mdash; 12 pasts and 11 fighting styles, each with its own weapon and active skill.</span>
       </div>
       <div class="compare__row" role="row">
-        <span role="cell">The base is crates and menus.</span>
-        <span role="cell">A four-floor building where every room is worked by hand.</span>
+        <span role="cell">Bases are storage crates and crafting menus.</span>
+        <span role="cell">A four-floor building where fulfilling requests brings each room to life &mdash; kitchen, gym, infirmary, armory, and firing range.</span>
       </div>
       <div class="compare__row" role="row">
-        <span role="cell">Guns are things you find.</span>
-        <span role="cell">Guns are built part by part at a workbench, often for a friend.</span>
+        <span role="cell">Firearms are disposable loot drops.</span>
+        <span role="cell">Build guns part by part on a hands-on workbench, customize them from ~100 parts, and test them on the range next door.</span>
       </div>
     </div>
   </section>
@@ -98,106 +107,104 @@
   <section class="pillars wrap" aria-labelledby="run-title">
     <div class="pillars__head">
       <p class="eyebrow">How a run plays</p>
-      <h2 id="run-title">One day at a time</h2>
+      <h2 id="run-title">One sortie at a time</h2>
     </div>
 
     <article class="pillar">
-      <figure class="shot"><img src="img/cards.jpg" width="1220" height="686" loading="lazy" alt="A survivor's notebook asks how this person fights, with three photo cards: Hawkeye, Juggernaut and Desperado."></figure>
+      <figure class="shot"><img src="img/cards.jpg" width="1440" height="810" loading="lazy" alt="Character build cards screen showing a Reservist who fights as a Hawkeye, with Coward, Endless Stand, and House Raider cards."></figure>
       <div class="pillar__text">
         <h3>Every run starts with who you were.</h3>
-        <p>A notebook asks three questions: who was this person, how do they fight, what can they do? You answer with photo cards. A mechanic who fights like a juggernaut plays nothing like a locksmith with a sniper's eye.</p>
-        <p>53 character cards, and they keep growing, branching and scarring as the run goes on.</p>
+        <p>Answer three questions with cards: who was this person, how do they fight, and what can they pull off under pressure? A mechanic fighting like a juggernaut plays nothing like a hunter fighting like a ghost.</p>
+        <p>12 pasts, 11 fighting styles, and 16 tactical gear items across three slots. New ability cards and in-sortie improvisations keep reshaping your build all the way to the roof.</p>
       </div>
     </article>
 
     <article class="feature">
       <div class="feature__text">
-        <h3>Pick a job. Make it home.</h3>
-        <p>Each morning you choose the day's job across six districts of the dead city, on streets pieced together fresh for every raid. Every job asks something different of the squad, and they don't all end the same way.</p>
+        <h3>Six districts. Go where you need to.</h3>
+        <p>The van drops your squad in one of six hand-built semi-open districts: Roadside Outskirts, Suburb, Downtown, Station District, Hospital District, and Army Base. Clear buildings room by room at your own pace &mdash; everything you clear stays cleared.</p>
       </div>
       <div class="gallery gallery--3">
-        <figure class="shot tagged"><img src="img/job_lights.jpg" width="960" height="540" loading="lazy" alt="In a dark subway substation, a survivor restores the power while zombies pour in from the street."><figcaption>Lights On</figcaption></figure>
-        <figure class="shot tagged"><img src="img/job_apc.jpg" width="960" height="540" loading="lazy" alt="A survivor works the hatch of an abandoned APC in a military motor pool, its headlights on."><figcaption>Start the APC</figcaption></figure>
-        <figure class="shot tagged"><img src="img/job_family.jpg" width="960" height="540" loading="lazy" alt="A suburban house with its walls cut away: the trapped family waits inside while the squad holds the door."><figcaption>Rescue the Trapped Family</figcaption></figure>
+        <figure class="shot tagged"><img src="img/dist_subway.jpg" width="960" height="540" loading="lazy" alt="On a subway platform beside a stalled train, a survivor covers the mechanic during a rescue."><figcaption>Station District &middot; The mechanic</figcaption></figure>
+        <figure class="shot tagged"><img src="img/dist_gas.jpg" width="960" height="540" loading="lazy" alt="A survivor pushes into a dense green gas pocket in the back streets toward a sealed crate."><figcaption>Back-street gas pockets</figcaption></figure>
+        <figure class="shot tagged"><img src="img/dist_family.jpg" width="960" height="540" loading="lazy" alt="Survivors escort the trapped family out of a suburban house as infected close in."><figcaption>Suburb &middot; The trapped family</figcaption></figure>
       </div>
-      <ul class="jobs" aria-label="Kinds of jobs">
-        <li><b>Rescue</b><span>Get someone out alive, and they move into your building.</span><em>The Doctor in the Isolation Ward · Passengers of the Stalled Train</em></li>
-        <li><b>Restore</b><span>Bring the power or an engine back. Everything hears it come on.</span><em>Lights On · Secure the Cold Room · Start the APC</em></li>
-        <li><b>Hold</b><span>Stand your ground at the pump or the transmitter until the work is done.</span><em>Fill the Tank · Hold the Transmitter</em></li>
-        <li><b>Break in</b><span>Cut the shutter, trip the alarm, take what's behind it.</span><em>Breach the Armory · Loot the Cargo Car · Seized Goods Locker</em></li>
-        <li><b>Sneak</b><span>Go in at night. One shot and the whole street wakes.</span><em>Night Refuel · Night Hoard Run</em></li>
-        <li><b>Run</b><span>The road is gone. Cross on foot to where the van waits.</span><em>Gas Station Run · Suburb Run</em></li>
+      <ul class="jobs" aria-label="What happens on a sortie">
+        <li><b>Requests</b><span>25 character and story requests point you toward specific districts and landmarks.</span><em>Rosa &middot; Cole &middot; Nora &middot; Han</em></li>
+        <li><b>Free Search</b><span>Enter any building and clear it room by room. Safes and lockers are loud.</span><em>What you clear stays cleared</em></li>
+        <li><b>Gas Pockets</b><span>Toxic green zones guard sealed military crates. Bring a mask to go deeper.</span><em>Better masks reach the core</em></li>
+        <li><b>Resident Bosses</b><span>Each district harbors its own boss. Slip past it, or come geared to fight.</span><em>Brute &middot; Rampaging Brute &middot; Riot Captain &middot; Snatcher &middot; Head Nurse &middot; Gas Juggernaut</em></li>
+        <li><b>Story Operations</b><span>Six major operations that reshape the shelter: four rescues, the radio tower, and the roof.</span><em>The family &middot; Officer &middot; Mechanic &middot; Doctor</em></li>
+        <li><b>Nightfall</b><span>Stay out past dusk and the infected hear farther, spot faster, and hunt relentlessly.</span><em>Push your luck or extract early</em></li>
       </ul>
     </article>
 
     <article class="pillar pillar--flip">
-      <figure class="shot"><img src="img/van.jpg" width="1920" height="1080" loading="lazy" alt="The van pushes through the horde into a flare ring at a gas station where four survivors are holding."></figure>
+      <figure class="shot"><img src="img/van.jpg" width="1600" height="900" loading="lazy" alt="The survivor van rolls down a rain-slicked road at night with headlights cutting through the dark."></figure>
       <div class="pillar__text">
-        <h3>The ride home is never quiet.</h3>
-        <p>A loud job brings the whole block. Fire the flare and hold until your driver pushes through the horde, or cut through the alleys to where the van waits on the far side. It goes quiet, then the horde comes, then you get a breath.</p>
+        <h3>Lose what you carry, never who you are.</h3>
+        <p>Underestimate a street and three or four infected are enough to take you down. Fall in the field and you lose your pack &mdash; only your inner pocket and character make it back. Signal the van when you&rsquo;re ready, and get the whole squad aboard.</p>
       </div>
     </article>
 
     <article class="pillar">
-      <figure class="shot"><img src="img/tail.jpg" width="1440" height="810" loading="lazy" alt="A survivor runs down a suburban street with a growing pack of zombies right behind."></figure>
+      <figure class="shot"><img src="img/tail.jpg" width="1440" height="810" loading="lazy" alt="A survivor searches a dark building interior by flashlight as the front walls fade away for tactical visibility."></figure>
       <div class="pillar__text">
-        <h3>What you wake follows you.</h3>
-        <p>Zombies you stir up don't lose interest when you turn a corner. They come after you, and the pack behind you is part of every choice: fight it now, or keep moving and bring it to the job.</p>
+        <h3>Noise wakes the city.</h3>
+        <p>Sprinting, gunfire, and cracking a locked safe all carry across the block, waking sleepers from inside nearby buildings. Move quietly past the dead, trigger an environmental blast to clear a choke point, or fight your way out before dusk turns to night.</p>
       </div>
     </article>
 
     <article class="feature">
       <div class="feature__text">
         <h3>Who you were changes how you fight.</h3>
-        <p>How a character fights sets the weapon they are issued and their place in the squad. Hold a street with a machine gun, clear a corner with a rocket, wade into the crowd with an axe, or keep everyone standing. 13 roles, each with its own weapon, and every card picked along the way bends it further.</p>
+        <p>Your fighting style sets your issued firearm and a unique active skill. Pull a horde onto a heavy machine gun, lure it onto a remote explosive, drop smoke in the dark, or revive a downed teammate from across the street. Sidestep a boss charge, equip tactical gear, and combine skills across a four-player squad.</p>
       </div>
-      <div class="gallery gallery--2">
-        <figure class="shot tagged"><img src="img/role_mg.jpg" width="960" height="540" loading="lazy" alt="A juggernaut fires a general-purpose machine gun up the street at a running pack."><figcaption>Juggernaut · General-Purpose MG</figcaption></figure>
-        <figure class="shot tagged"><img src="img/role_rocket.jpg" width="960" height="540" loading="lazy" alt="A rocket explodes against a building corner where a pack has gathered."><figcaption>Mad Bomber · Rocket Launcher</figcaption></figure>
-        <figure class="shot tagged"><img src="img/role_axe.jpg" width="960" height="540" loading="lazy" alt="A berserker swings a fire axe into a crowd of zombies."><figcaption>Berserker · Fire Axe</figcaption></figure>
-        <figure class="shot tagged"><img src="img/role_medic.jpg" width="800" height="450" loading="lazy" alt="A field medic kneels to revive a downed teammate."><figcaption>Field Medic · Crossbow</figcaption></figure>
+      <div class="gallery gallery--3">
+        <figure class="shot tagged"><img src="img/style_bomb.jpg" width="960" height="540" loading="lazy" alt="A Mad Bomber lure bomb detonates in the middle of the crowd it pulled in."><figcaption>Mad Bomber &middot; Lure bomb</figcaption></figure>
+        <figure class="shot tagged"><img src="img/style_smoke.jpg" width="960" height="540" loading="lazy" alt="At night a Ghost survivor drops a smoke grenade in the street as zombies close in."><figcaption>Ghost &middot; Smoke at night</figcaption></figure>
+        <figure class="shot tagged"><img src="img/style_coop.jpg" width="960" height="540" loading="lazy" alt="Four players hold a rain-soaked street together using coordinated gunfire and tactical skills."><figcaption>4-player squad synergy</figcaption></figure>
       </div>
     </article>
 
     <article class="feature">
       <div class="feature__text">
-        <h3>Come home. Keep changing.</h3>
-        <p>After every raid the van pulls into the garage of Linden Plaza and everyone unpacks what they carried home. Then the building needs you, by hand: restart the generator, cook what you brought back, collect the eggs, choose what to research next and stitch your own bite.</p>
-        <p>The people you rescue move in, take a job in the building and have to eat. Every few nights the days leave something in your bones: a new ability, a scar or a habit.</p>
+        <h3>Come home. Bring the rooms to life.</h3>
+        <p>After every sortie the van rolls back into Linden Plaza. Fulfill requests for Rosa, Cole, Nora, and Han and dark rooms light up across all four floors: the kitchen cooks sortie buffs, the gym builds your stamina, the infirmary mixes injectors, the armory builds and tests firearms, and a sealed basement bunker opens.</p>
+        <p>Rescue the four people the evacuation missed and they move in to open deeper rooms and story arcs. No hunger meters, sickness spirals, or upkeep chores &mdash; the shelter is a true safe haven that grows with your progress.</p>
       </div>
       <div class="gallery gallery--4">
-        <figure class="shot tagged"><img src="img/home_back.jpg" width="960" height="540" loading="lazy" alt="The van back in the garage of Linden Plaza, survivors unloading."><figcaption>Made it back</figcaption></figure>
-        <figure class="shot tagged"><img src="img/home_cards.jpg" width="960" height="540" loading="lazy" alt="The notebook offers three ability cards: Iron Skin, Counterattack and Finisher."><figcaption>A new card</figcaption></figure>
-        <figure class="shot tagged"><img src="img/home_power.jpg" width="960" height="540" loading="lazy" alt="Lights come on in the basement as the generator starts."><figcaption>Power</figcaption></figure>
-        <figure class="shot tagged"><img src="img/home_cook.jpg" width="960" height="540" loading="lazy" alt="Chopping a carrot on a board for canned stew."><figcaption>Cooking</figcaption></figure>
-        <figure class="shot tagged"><img src="img/home_hens.jpg" width="960" height="540" loading="lazy" alt="Shooing a hen off her eggs in the rooftop coop."><figcaption>Hens</figcaption></figure>
-        <figure class="shot tagged"><img src="img/home_research.jpg" width="960" height="540" loading="lazy" alt="The research board, with cards still to unlock."><figcaption>Research</figcaption></figure>
-        <figure class="shot tagged"><img src="img/home_roof.jpg" width="960" height="540" loading="lazy" alt="The roof of Linden Plaza: a fenced garden, a coop and the helipad."><figcaption>Roof garden</figcaption></figure>
-        <figure class="shot tagged"><img src="img/home_stitch.jpg" width="960" height="540" loading="lazy" alt="Stitching a bite on your own left arm."><figcaption>Your own wounds</figcaption></figure>
+        <figure class="shot tagged"><img src="img/home_quest.jpg" width="960" height="540" loading="lazy" alt="The quest window showing Grandma Rosa asking for a water drum from the Roadside Outskirts."><figcaption>Survivor requests</figcaption></figure>
+        <figure class="shot tagged"><img src="img/home_power.jpg" width="960" height="540" loading="lazy" alt="Starting the basement generator brings power and warm light back to Linden Plaza."><figcaption>Restoring power</figcaption></figure>
+        <figure class="shot tagged"><img src="img/home_kitchen.jpg" width="960" height="540" loading="lazy" alt="Two survivors stand in the lit kitchen with a pot cooking on the stove."><figcaption>The kitchen</figcaption></figure>
+        <figure class="shot tagged"><img src="img/home_infirmary.jpg" width="960" height="540" loading="lazy" alt="The infirmary tabletop laid out with flasks and combat injectors ready to mix."><figcaption>The infirmary</figcaption></figure>
       </div>
     </article>
 
-    <article class="pillar pillar--flip">
-      <figure class="shot"><img src="img/workbench.jpg" width="1316" height="740" loading="lazy" alt="Pouring molten metal into a mould at the workbench, marked Perfect."></figure>
-      <div class="pillar__text">
+    <article class="feature">
+      <div class="feature__text">
         <h3>Every gun, part by part.</h3>
-        <p>Guns are made at the workbench one step at a time: cast, drill, rifle the barrel, weld, assemble. Then each one hangs on its owner's rack. Every gun is built for someone.</p>
+        <p>Craft firearms directly on the basement armory workbench in four hands-on steps: cast, drill, rifle the barrel, and assemble. Customize builds from ~100 parts across four ammo families, then step next door to the firing range to test recoil and optics before taking them into the dark.</p>
+      </div>
+      <div class="gallery gallery--2">
+        <figure class="shot tagged"><img src="img/workbench.jpg" width="1280" height="720" loading="lazy" alt="A tactical shotgun laid out on the armory workbench with tools and rifles racked above it."><figcaption>Armory workbench</figcaption></figure>
+        <figure class="shot tagged"><img src="img/range.jpg" width="1280" height="720" loading="lazy" alt="Testing a custom rifle down the basement firing range against target dummies."><figcaption>Firing range</figcaption></figure>
       </div>
     </article>
 
     <article class="pillar">
-      <figure class="shot"><img src="img/boss.jpg" width="1120" height="630" loading="lazy" alt="Four survivors fire on the Brute as it lands in the street in a burst of fire."></figure>
+      <figure class="shot"><img src="img/boss.jpg" width="1440" height="810" loading="lazy" alt="The Rampaging Brute slams into a parked red pickup truck in a cloud of dust on a suburban street."></figure>
       <div class="pillar__text">
-        <h3>Then something bigger comes.</h3>
-        <p>The Brute leaps into the street, slams the ground and shoves you across it. Bosses grow tougher with every player in the squad.</p>
+        <h3>Six resident district bosses.</h3>
+        <p>A Brute in the scrapyard, a Rampaging Brute at the suburb supermarket, a Riot Captain downtown, a Snatcher in the subway, a Head Nurse in the hospital, and a Gas Juggernaut at the army base. None of them warn you with glowing marks on the floor &mdash; read body language, listen for cues, sidestep a charge, and come prepared.</p>
       </div>
     </article>
 
     <article class="pillar pillar--flip">
-      <figure class="shot"><img src="img/rooftop.jpg" width="1600" height="900" loading="lazy" alt="Survivors fight off a horde on a rain-soaked rooftop."></figure>
+      <figure class="shot"><img src="img/rooftop.jpg" width="1600" height="900" loading="lazy" alt="A searchlight sweeps across the roof of Linden Plaza where UNRESCUED is painted beside survivors gathered around a fire."></figure>
       <div class="pillar__text">
         <h3>Call the last helicopter.</h3>
-        <p>Bring back what the helipad needs from the deepest districts, clear the roof and call it in. Then hold the stairs.</p>
+        <p>Restore the radio, secure the radio tower, clear the roof, and signal the last helicopter &mdash; then hold the stairwell until it arrives. Six escalating threat tiers wait for the runs after that.</p>
       </div>
     </article>
 
@@ -205,16 +212,16 @@
 
   <section class="also wrap" aria-label="More about the game">
     <div class="also__item">
-      <h3>Wounds and names</h3>
-      <p>Injuries land on body parts. A bite can carry the infection, and you won't know until the fever comes. Death is permanent; the fallen are remembered in the lobby.</p>
+      <h3>The walk in</h3>
+      <p>Your first run starts out in the city. Follow the red UN sprayed on walls and wrecked cars until you reach the shutter of Linden Plaza.</p>
     </div>
     <div class="also__item">
       <h3>Together or alone</h3>
-      <p>Online co-op for 1–4 players with push-to-talk voice. Every part of the game can be played solo.</p>
+      <p>Online co-op for 1–4 players via Steam lobbies, friend invites, mid-raid rejoin, and push-to-talk voice. Every mode plays solo.</p>
     </div>
     <div class="also__item">
-      <h3>A city rebuilt every raid</h3>
-      <p>Each district is pieced together from hand-built blocks for every raid, with buildings you can enter and search room by room.</p>
+      <h3>Built in Unity 6</h3>
+      <p>Hand-built semi-open districts powered by Unity 6 URP lighting, Surface Cache GI, and custom orthographic reflections.</p>
     </div>
   </section>
 
@@ -222,14 +229,15 @@
     <h2 id="facts-title">Fact sheet</h2>
     <dl class="facts__list">
       <div><dt>Title</dt><dd>Unrescued</dd></div>
-      <div><dt>Developer</dt><dd>ProjectLeft</dd></div>
-      <div><dt>Genre</dt><dd>Co-op zombie roguelite</dd></div>
-      <div><dt>Players</dt><dd>1–4, online co-op · fully playable solo</dd></div>
+      <div><dt>Developer</dt><dd>ProjectLeft (Solo developer, Japan)</dd></div>
+      <div><dt>Genre</dt><dd>Co-op tactical zombie roguelite</dd></div>
+      <div><dt>Players</dt><dd>1–4, online co-op (Steam lobbies &amp; voice) &middot; fully playable solo</dd></div>
       <div><dt>Platform</dt><dd>PC (Steam)</dd></div>
-      <div><dt>Engine</dt><dd>Unity 6</dd></div>
-      <div><dt>Status</dt><dd>In development · playable build</dd></div>
-      <div><dt>Release</dt><dd>Early Access, planned for 2027</dd></div>
-      <div><dt>Languages</dt><dd>English, Korean</dd></div>
+      <div><dt>Engine</dt><dd>Unity 6 (URP)</dd></div>
+      <div><dt>Status</dt><dd>Playable build (6 districts, 6 story operations)</dd></div>
+      <div><dt>Public Demo</dt><dd>Arrival Walk + Act I &middot; Steam Next Fest (June 2027)</dd></div>
+      <div><dt>Release</dt><dd>Early Access planned for Q3 2027 &middot; 1.0 target Spring 2028</dd></div>
+      <div><dt>Languages</dt><dd>English, Korean (Simplified Chinese, Japanese, Russian, Spanish &amp; Brazilian Portuguese planned)</dd></div>
       <!-- Shown only once SITE.contactEmail is filled in (script at the bottom). -->
       <div id="contact-row" hidden><dt>Contact</dt><dd><a id="contact-link" href="#"></a></dd></div>
     </dl>
@@ -240,17 +248,17 @@
 <footer class="footer">
   <div class="wrap footer__body">
     <img class="footer__logo" src="img/logo.png" width="1280" height="436" alt="" loading="lazy">
-    <p>© 2026 ProjectLeft. Unrescued is in development; everything shown is work in progress.</p>
-    <p>Made with Unity.</p>
+    <p>&copy; 2026 ProjectLeft. Unrescued is in active development; visuals and features shown are work in progress.</p>
+    <p>Made with Unity 6.</p>
   </div>
 </footer>
 
 <script>
-  // Links to fill in later. Leave a value empty and the page shows "coming soon" (or hides the contact row).
+  // Links to fill in when live. Leave empty to show "coming soon".
   var SITE = {
-    steamAppId: "",   // e.g. "1234560" once the Coming Soon page is public
-    youtubeId: "i7m5EQDgjhA",  // Fellowship video (https://youtu.be/i7m5EQDgjhA)
-    contactEmail: "uijin95" + "@" + "gmail.com"  // split so simple scrapers don't pick it up
+    steamAppId: "",   // e.g. "1234560" once the Steam Coming Soon page is public
+    youtubeId: "",    // Paste the new Trailer v5 YouTube video ID once uploaded (removed legacy 11-18 video ID)
+    contactEmail: "uijin95" + "@" + "gmail.com"
   };
 
   (function () {
@@ -276,7 +284,7 @@
       play.addEventListener("click", function () {
         var f = document.createElement("iframe");
         f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(SITE.youtubeId) + "?autoplay=1&rel=0";
-        f.title = "Unrescued gameplay video";
+        f.title = "Unrescued gameplay trailer";
         f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
         f.allowFullscreen = true;
         box.replaceChildren(f);
